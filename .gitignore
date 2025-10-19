@@ -1,0 +1,31 @@
+# Скомпилированные файлы Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Каталоги сборки (Maven/Gradle)
+target/
+build/
+
+# Файлы IDE (IntelliJ IDEA, Eclipse, VS Code)
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Лог-файлы
+*.log
+logs/
+
+# Временные файлы
+*.tmp
+temp/
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
